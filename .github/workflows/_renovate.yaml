@@ -55,8 +55,8 @@ jobs:
         uses: renovatebot/github-action@6ade2f452bcca36cb9f578a9ca21cb1f16894fa5 # v48.0.1
         with:
           configurationFile: .github/renovate/renovate-global-config.json
-          renovate-image: renovate/renovate@sha256:f88c659a3fbec410e4661cfc1f3a1c1a848c421c81418cd5d6f491c05cf4412e
-          renovate-version: 44.258.1
+          renovate-image: renovate/renovate@sha256:7ade80da764bf37c73da80bed54df334f90b071356e66a374dcf482a1d8dbfdc
+          renovate-version: 45.6.0
           token: ${{ steps.app-token.outputs.token }}
         env:
           LOG_LEVEL: ${{ inputs.log-level || 'info' }}
