@@ -96,7 +96,7 @@ jobs:
     runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: docker://ghcr.io/ulfiac/terragrunt-hcl-fmt:1.2.2@sha256:dbde0016c98a709c01711edf8ca502df41ce4a09d5f57636ae056e53d3c81f12
+      - uses: docker://ghcr.io/ulfiac/terragrunt-hcl-fmt:1.2.3@sha256:8466bcaaf22f03ac830c065bdaf01d78d626b3de520919bca94c5972bcc6ff04
         with:
           args: --check --diff .
 
