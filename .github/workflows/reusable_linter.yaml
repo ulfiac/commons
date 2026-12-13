@@ -83,30 +83,30 @@ jobs:
   # terraform syntax linter
   terraform-fmt:
     if: ${{ inputs.terraform-fmt }}
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-26.04-arm
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: docker://ghcr.io/ulfiac/terraform-fmt:1.17.2@sha256:c771f92017ebb41cb0653a9fe88c38b094bc23a0a5ea1d0395a94c093cf7e1f4
+      - uses: docker://ghcr.io/ulfiac/terraform-fmt:1.17.2@sha256:bbc36194c9d04ada4ebf44f2bd451dfc05c9a28532ced68a572564c01bfe87d1
         with:
           args: -check -diff -recursive .
 
   # hcl syntax linter
   terragrunt-hcl-fmt:
     if: ${{ inputs.terragrunt-hcl-fmt }}
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-26.04-arm
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: docker://ghcr.io/ulfiac/terragrunt-hcl-fmt:1.2.3@sha256:8466bcaaf22f03ac830c065bdaf01d78d626b3de520919bca94c5972bcc6ff04
+      - uses: docker://ghcr.io/ulfiac/terragrunt-hcl-fmt:1.2.3@sha256:43cc6bc2539532eb9b8296e100918efd9d3089f3dd42f3de2bd7ad1a463ce3ee
         with:
           args: --check --diff .
 
   # terraform linter
   tflint:
     if: ${{ inputs.tflint }}
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-26.04-arm
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: docker://ghcr.io/ulfiac/tflint:0.66.0@sha256:4ef063ba1fe3bbc91ab4294d56801a7fe70b4d8dcb25215e8adebeb26b4e7a8f
+      - uses: docker://ghcr.io/ulfiac/tflint:0.66.0@sha256:55b85f5917e7076ee64bb533a402218f48f12a193f89778b061586a4187d77c2
         with:
           args: --recursive --color
 
