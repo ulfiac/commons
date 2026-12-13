@@ -63,7 +63,7 @@ jobs:
   # github action workflow linter
   actionlint:
     if: ${{ inputs.actionlint }}
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-26.04-arm
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: docker://rhysd/actionlint:1.7.12@sha256:b1934ee5f1c509618f2508e6eb47ee0d3520686341fec936f3b79331f9315667
@@ -73,7 +73,7 @@ jobs:
   # shell script linter
   shellcheck:
     if: ${{ inputs.shellcheck }}
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-26.04 # does not support arm yet (2026-12-13)
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: ludeeus/action-shellcheck@00cae500b08a931fb5698e11e79bfbd38e612a38 # 2.0.0
@@ -113,7 +113,7 @@ jobs:
   # security scanner
   trivy-config:
     if: ${{ inputs.trivy-config }}
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-26.04-arm
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
