@@ -86,7 +86,7 @@ jobs:
     runs-on: ubuntu-26.04-arm
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: docker://ghcr.io/ulfiac/terraform-fmt:1.17.2@sha256:bbc36194c9d04ada4ebf44f2bd451dfc05c9a28532ced68a572564c01bfe87d1
+      - uses: docker://ghcr.io/ulfiac/terraform-fmt:1.17.3@sha256:2dc07c28ef8eb39e962f33e661b2886961db3192b877846538081b8a1ca01710
         with:
           args: -check -diff -recursive .
 
@@ -96,7 +96,7 @@ jobs:
     runs-on: ubuntu-26.04-arm
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: docker://ghcr.io/ulfiac/terragrunt-hcl-fmt:1.2.3@sha256:43cc6bc2539532eb9b8296e100918efd9d3089f3dd42f3de2bd7ad1a463ce3ee
+      - uses: docker://ghcr.io/ulfiac/terragrunt-hcl-fmt:1.2.4@sha256:c1da3a3af8f8f1675a72af95a05cde1f729dd2e833e250fd0ffa7a55c75bc7fc
         with:
           args: --check --diff .
 
@@ -106,7 +106,7 @@ jobs:
     runs-on: ubuntu-26.04-arm
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: docker://ghcr.io/ulfiac/tflint:0.66.0@sha256:55b85f5917e7076ee64bb533a402218f48f12a193f89778b061586a4187d77c2
+      - uses: docker://ghcr.io/ulfiac/tflint:0.66.0@sha256:1a5c323f13c8ad16bf83faf8b0a07d4b7d8663ded842b81b260fe1897d73be57
         with:
           args: --recursive --color
 
