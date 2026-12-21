@@ -52,7 +52,7 @@ jobs:
           private-key: ${{ secrets.RENOVATE_BOT_APP_PRIVATE_KEY }}
 
       - name: run renovate
-        uses: renovatebot/github-action@0f8f1d776438c9c3eac685549bef128e74fc332d # v48.0.2
+        uses: renovatebot/github-action@cd01a7e29b5091242878d716318b19d554f7ee30 # v48.0.3
         with:
           configurationFile: .github/renovate/renovate-global-config.json
           renovate-image: renovate/renovate@sha256:3dc89fbb70a0e67e9ed566b13812314657dc5721d03d61ea023bb3110f6858cb
